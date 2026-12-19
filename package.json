@@ -1,0 +1,19 @@
+{
+  "name": "angola-prazos",
+  "version": "0.1.0",
+  "description": "Dias úteis, feriados nacionais de Angola (Lei 11/18) e prazos fiscais mensais (AGT/INSS). Zero dependências. / Business days, Angolan public holidays and monthly tax deadlines.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": ["angola", "feriados", "holidays", "AGT", "INSS", "IVA", "IRT", "prazos", "dias-uteis", "contabilidade"],
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.6.0", "vitest": "^2.1.0", "@types/node": "^22.0.0" }
+}
